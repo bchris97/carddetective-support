@@ -1,9 +1,12 @@
-# Card Detective Support
+# Card Detective Support (moved)
 
-Source of the public support and privacy pages, served by GitHub Pages:
+The support and privacy pages now live in the landing-page repo
+(`card-detective-web`), served at:
 
-- Support: https://bchris97.github.io/carddetective-support/ (`index.html`)
-- Privacy Policy: https://bchris97.github.io/carddetective-support/privacy.html (`privacy.html`)
+- Support: https://carddetective.app/support/
+- Privacy Policy: https://carddetective.app/privacy/
 
-Both share `site.css`, which matches the landing page's look. Edit the HTML
-files — GitHub Pages serves `index.html` in preference to this README.
+This repo only holds redirect pages so old links keep working — the app's
+Settings screen (builds before the URL update), the App Store listing and
+the App Store privacy-policy URL point here. Don't delete it. Edit the pages
+in `card-detective-web` instead.
