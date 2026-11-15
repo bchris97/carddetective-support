@@ -39,7 +39,7 @@
       <h3>Device ID</h3>
       <p>The app creates a random identifier on your device and keeps it in your iPhone's keychain, so it survives reinstalling the app. It is not linked to your name, email or Apple ID. We use it to count your scans, to connect your Pro subscription, to store your cloud backup, and to understand how the app is used (see below).</p>
       <h3>Card photos</h3>
-      <p>Photos you scan are sent to our server and to Anthropic to identify the card. We do not keep them after the scan, except card photos backed up with Pro (below).</p>
+      <p>Photos you scan are sent to our server and to the AI service that identifies the card. We do not keep them after the scan, except card photos backed up with Pro (below).</p>
       <h3>Your collection</h3>
       <p>Cards you add are stored on your device. With Pro, your collection is also backed up to our server: card details, groups, notes, quantities, prices you entered, and a smaller copy of each card photo. This lets you restore it on a new phone.</p>
       <h3>Usage information</h3>
@@ -49,7 +49,7 @@
       <h3>Notifications</h3>
       <p>If you turn on price alerts, we store your device's notification token so we can send them. Turning alerts off stops them.</p>
       <h3>Purchases</h3>
-      <p>Subscriptions are handled by Apple. We learn whether you have an active subscription through RevenueCat. We never receive your payment details.</p>
+      <p>Subscriptions are handled by Apple. We learn whether you have an active subscription through our subscription provider. We never receive your payment details.</p>
       <h3>Server logs</h3>
       <p>Our server keeps logs for about 7 days to fix problems. They can include your device ID and the details of cards you scanned.</p>
     </section>
@@ -67,16 +67,9 @@
     </section>
 
     <section>
-      <h2>Services we use</h2>
-      <ul>
-        <li><strong>Anthropic (Claude)</strong> — identifies cards from your photos</li>
-        <li><strong>eBay Browse API</strong> — current listing prices; we send card details only, never anything about you</li>
-        <li><strong>TCGdex, pokemontcg.io, Scryfall and YGOPRODeck</strong> — trading card market prices; card details only</li>
-        <li><strong>RevenueCat</strong> — subscription status</li>
-        <li><strong>Railway</strong> — hosts our server, database and backed-up card photos</li>
-        <li><strong>Expo</strong> — delivers app updates</li>
-        <li><strong>Apple</strong> — purchases and notifications</li>
-      </ul>
+      <h2>Who receives your information</h2>
+      <p>Only the companies that run parts of the app for us: one identifies cards from your photos, one manages subscriptions, and others host our server and backups and deliver app updates and notifications. Each receives only what it needs for that job. We use only providers that publish security and privacy commitments for the data they handle.</p>
+      <p>To look up prices we send card details only — such as the player, set and card number — never anything about you.</p>
     </section>
 
     <section>
